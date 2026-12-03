@@ -40,6 +40,8 @@ hero_media = ""
 
 +++
 
+**12/2026** &mdash; I started as a Postdoctoral Researcher in the Computational Social Science group at the [Center for Critical Computational Studies (C3S)](https://www.c3s-frankfurt.de/), Goethe University Frankfurt, where I work with [Lisa Oswald](https://lfoswald.github.io/).
+
 **11/2026** &mdash; On 25 November, I'll give a talk at the [Politics and Internet Working Group (PING)](https://kmunger.github.io/ping.html) at the European University Institute in Florence.
 
 **09/2026** &mdash; Our DFG-funded project VideoParl (w/ [Christian Arnold](https://chrisguarnold.github.io/) and [Christian Stecker](https://chrstecker.de/)) now has its own website: [videoparl.github.io](https://videoparl.github.io/). The project draws on more than 30,000 hours of video from all 16 German state parliaments and the Bundestag (2005&ndash;2023), covering over 100,000 speeches, to study political communication beyond words alone.

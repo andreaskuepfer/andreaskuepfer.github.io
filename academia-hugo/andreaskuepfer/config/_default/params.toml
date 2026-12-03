@@ -54,9 +54,9 @@ time_format = "3:04 PM"
 ############################
 
 # Enter contact details (optional). To hide a field, clear it to "".
-email = "andreas.kuepfer@tu-darmstadt.de"
-phone = "+49 (0)6151 1657354"
-address = "S3|12 515 Residenzschloss 1, 64283 Darmstadt, Germany"
+email = "kuepfer@c3s.uni-frankfurt.de"
+phone = ""
+address = "IKB building, 2nd floor, Eschersheimer Landstraße 121, 60322 Frankfurt am Main, Germany"
 
 # Office hours: use `<br>` to insert a line break, or set to "" to remove office hours
 office_hours = ""
@@ -86,8 +86,8 @@ contact_links = [
 #   3: OpenStreetMap (Mapbox)
 map = 2
 map_api_key = "AIzaSyBu5nZKbeK-WHQ70oqOWo-_4VmwOwKP9YQ"
-latitude = "49.872912"
-longitude =  "8.655226"
+latitude = "50.126884"
+longitude =  "8.673177"
 zoom = 15
 
 ############################
