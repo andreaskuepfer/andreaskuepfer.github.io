@@ -5,7 +5,7 @@
 {{ $title := $p.Title }}
 {{ $status := "" }}
 {{ $venue := "" }}
-{{ $suffix := findRE `\s*\((R&R|Under [Rr]eview)[^)]*\)\s*$` $title }}
+{{ $suffix := findRE `\s*\((R&R|Under [Rr]eview|Conditionally [Aa]ccepted)[^)]*\)\s*$` $title }}
 {{ with $suffix }}
   {{ $raw := index . 0 }}
   {{ $title = strings.TrimSuffix $raw $title }}
@@ -26,6 +26,8 @@
 {{ if not $published }}
   {{ if eq $status "R&R" }}
     {{ $venue = cond (ne $venue "") (printf "R&R at %s" $venue) "R&R" }}
+  {{ else if hasPrefix $status "Conditionally" }}
+    {{ $venue = cond (ne $venue "") (printf "Conditionally accepted at %s" $venue) "Conditionally accepted" }}
   {{ else if $status }}
     {{ $venue = "Under review" }}
   {{ else }}

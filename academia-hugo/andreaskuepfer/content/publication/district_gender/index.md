@@ -1,5 +1,5 @@
 ---
-title: "A Pipeline for Extracting Data from Videos of Complex Events (R&R at Political Analysis)"
+title: "A Pipeline for Extracting Data from Videos of Complex Events (Conditionally Accepted at Political Analysis)"
 authors:
 - Mirya Holman
 - admin
