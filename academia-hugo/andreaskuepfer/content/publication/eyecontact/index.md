@@ -14,7 +14,7 @@ publishDate: "2025-07-01T00:00:00Z"
 # 7 = Thesis; 8 = Blog Post
 research_theme: "parliament"
 publication_types: ["3"]
-wp_rank: 3
+wp_rank: 2
 
 # Publication name and optional abbreviated publication name.
 publication: ""

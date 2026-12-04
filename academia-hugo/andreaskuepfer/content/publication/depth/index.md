@@ -1,5 +1,5 @@
 ---
-title: "Structuring Quantitative Image Analysis with Object Prominence (R&R at Political Analysis)"
+title: "Structuring Quantitative Image Analysis with Object Prominence (Under Review)"
 authors:
 - Christian Arnold
 - admin
@@ -15,7 +15,7 @@ publishDate: "2023-03-13T00:00:00Z"
 # 7 = Thesis; 8 = Blog Post
 research_theme: "multimodal"
 publication_types: ["3"]
-wp_rank: 2
+wp_rank: 3
 
 # Publication name and optional abbreviated publication name.
 publication: "*Christian Arnold and Andreas Kuepfer, n.d. &quot;Structuring Quantitative Image Analysis with Metric Depth&quot; <i>Manuscript in preparation</i>.*"
